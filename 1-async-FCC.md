@@ -27,7 +27,6 @@ const aPromise = new Promise((resolve, reject) => {
 
 We create a promise that simulates an asynchronous operation using setTimeout. After one second the promise is resolved with the message "Operation successful!"
 
-
 ## How does the Async Attribute work inside script elements, and how does it differ from the defer attribute?
 
 async and defer can be very useful on loading a html page, since regular html with a script tag needs to stop the parsing to download the script and execute it and async and defer will provide a way to load scripts more efficiently.
@@ -81,7 +80,7 @@ second `.then()` to get the actual `data`.
 
 ### POST
 
-The **POST** method is used to send data to a server to create a resource. 
+The **POST** method is used to send data to a server to create a resource.
 
 ### PUT
 
@@ -90,4 +89,3 @@ The **PUT** method is used to update existing resources of a server.
 ### DELETE
 
 The DELETE method is used to delete a resource from the sever.
-
