@@ -79,7 +79,7 @@ For the defer attribute the order of executtion matters, they are executed in th
 
 ## What is the fetch API, and what are the common types of resources that are fetched from the network?
 
-The fetch API allows web apps to make network requests, typically to retrieve or send data to the server. This API provides a fetch() method that you can use to make these requests.
+The fetch API allows web apps to make network requests, typically to retrieve or send data to the server. This API provides a **fetch()** method that you can use to make these requests.
 
 ```Javascript
 fetch('https://api.example.com/data')
@@ -91,7 +91,7 @@ By default the Fetch API uses the GET method. The API will send data mostly in J
 
 ### GET
 
-This is a method used to retrieve data from a server. When you use fetch() without specifying a method, it defaults to GET.
+This is a method used to retrieve data from a server. When you use **fetch()** without specifying a method, it defaults to GET.
 
 ```Javascript
 fetch('https://api.example.com/data')
