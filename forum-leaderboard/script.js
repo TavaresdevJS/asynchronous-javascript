@@ -14,3 +14,31 @@ const allCategories = {
   432: { category: 'You Can Do This!', className: 'motivation' },
   560: { category: 'Back-End Development', className: 'backend' }
 };
+
+
+
+const timeAgo = (timeStr) => {
+    const now = new Date();
+    const timeObj = new Date(timeStr);
+
+    const timeMinutes = (now - timeObj) / 60000;
+    if(timeMinutes < 60) return `${Math.floor(timeMinutes)}m ago`;
+
+    const timeHour = timeMinutes / 60;
+    if(timeHour < 24) return `${Math.floor(timeHour)}h ago`;
+
+    const timeDay = timeHour / 24;
+    return `${Math.floor(timeDay)}d ago`;
+
+};
+
+console.log(timeAgo("2026-12-07T10:30:00Z"));
+
+const viewCount = (numView) => {
+    const roundedViews = Math.floor((numView)/1000);
+    if(numView >= 1000){
+        return `${roundedViews}k`
+    } else {
+        return numView;
+    }
+};
