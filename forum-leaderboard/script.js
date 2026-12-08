@@ -38,7 +38,6 @@ const viewCount = (numView) => {
   } else {
     return numView;
   }
-  return `<a class="category ${categoryClassName}" href="${forumCategoryUrl}${categoryClassName}/${categoryId}">${categoryClass}</a>`;
 };
 
 const forumCategory = (categoryId) => {
@@ -58,3 +57,18 @@ const forumCategory = (categoryId) => {
 };
 
 console.log(forumCategory(299));
+
+const avatars = (posters, users) => {
+  return posters
+    .map((poster) => {
+      const user = users.find((user) => user.id === poster.user_id);
+      let avatarSrc = user.avatar_template.replace("{size}", 30);
+      if (avatarSrc.startsWith("/")) {
+        avatarSrc = avatarUrl + avatarSrc;
+      }
+      return `<img src="${avatarSrc}" alt="${user.name}">`;
+    })
+    .join("");
+};
+
+avatars();
