@@ -15,6 +15,8 @@ const allCategories = {
   560: { category: "Back-End Development", className: "backend" },
 };
 
+const postsContainer = document.getElementById("posts-container");
+
 const timeAgo = (timeStr) => {
   const now = new Date();
   const timeObj = new Date(timeStr);
@@ -71,4 +73,42 @@ const avatars = (posters, users) => {
     .join("");
 };
 
-avatars();
+const showLatestPosts = (userObj) => {
+  const { users, topic_list } = userObj;
+  const { topics } = topic_list;
+
+  postsContainer.innerHTML = topics
+    .map((topic) => {
+      const {
+        id,
+        title,
+        views,
+        posts_count,
+        slug,
+        posters,
+        category_id,
+        bumped_at,
+      } = topic;
+      return `<tr>
+                <td>
+                  <a class="post-title" href="${forumTopicUrl}${slug}/${id}">${title}</a>
+                  ${forumCategory(category_id)}
+                </td>
+                <td>
+                  <div class="avatar-container">
+                    ${avatars(posters, users)}
+                  </div>
+                </td>
+                <td>
+                  ${posts_count - 1}
+                </td>
+                <td>
+                  ${viewCount(views)}
+                </td>
+                <td>
+                  ${timeAgo(bumped_at)}
+                </td>
+              </tr>`;
+    })
+    .join("");
+};
