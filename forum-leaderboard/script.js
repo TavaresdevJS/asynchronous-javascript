@@ -112,3 +112,14 @@ const showLatestPosts = (userObj) => {
     })
     .join("");
 };
+
+async function fetchData() {
+  try {
+    const res = await fetch(forumLatest);
+    showLatestPosts(await res.json());
+  } catch (error) {
+    console.log(error);
+  }
+}
+
+fetchData();
