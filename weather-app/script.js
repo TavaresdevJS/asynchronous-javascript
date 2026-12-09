@@ -3,11 +3,11 @@ const showWeatherBtn = document.getElementById("get-weather-btn");
 const mainTemperature = document.getElementById("main-temperature");
 const feelsLike = document.getElementById("feels-like");
 const humidity = document.getElementById("humidity");
-const wind = document.getElementById("wind");
+const windSpeed = document.getElementById("wind");
 const gust = document.getElementById("wind-gust");
 const icon = document.getElementById("weather-icon");
 const mainWeather = document.getElementById("weather-main");
-const location = document.getElementById("location");
+const locationCity = document.getElementById("location");
 
 async function getWeather(city) {
   try {
@@ -44,12 +44,13 @@ const renderWeather = (data) => {
   const weatherMain = weather[0].main;
   const weatherIcon = weather[0].icon;
 
-  location.textContent = `${name}`;
-  mainTemperature.textContent = `${main.temp}`;
-  feelsLike.textContent = `${main.feels_like}`;
-  humidity.textContent = `${main.humidity}`;
-  wind.textContent = `${wind.speed}`;
-  gust.textContent = `${wind.gust}`;
+  locationCity.textContent = `${name ?? "N/A"}`;
+  mainTemperature.textContent = `${main.temp ?? "N/A"}`;
+  feelsLike.textContent = `${main.feels_like ?? "N/A"}`;
+  humidity.textContent = `${main.humidity ?? "N/A"}`;
+  windSpeed.textContent = `${wind.speed ?? "N/A"}`;
+  gust.textContent = `${wind.gust ?? "N/A"}`;
   icon.src = `${weatherIcon}`;
-  mainWeather.textContent = `${weatherMain}`;
+  icon.alt = weatherMain;
+  mainWeather.textContent = `${weatherMain ?? "N/A"}`;
 };
