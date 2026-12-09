@@ -47,11 +47,11 @@ const renderWeather = (data) => {
   const weatherIcon = weather[0].icon;
 
   locationCity.textContent = `${name ?? "N/A"}`;
-  mainTemperature.textContent = `${main.temp ?? "N/A"}`;
-  feelsLike.textContent = `${main.feels_like ?? "N/A"}`;
-  humidity.textContent = `${main.humidity ?? "N/A"}`;
-  windSpeed.textContent = `${wind.speed ?? "N/A"}`;
-  gust.textContent = `${wind.gust ?? "N/A"}`;
+  mainTemperature.textContent = `${Math.round(main.temp)}°C`;
+  feelsLike.textContent = `Feels like ${main.feels_like ?? "N/A"}°C`;
+  humidity.textContent = `Humidity: ${main.humidity ?? "N/A"}%`;
+  windSpeed.textContent = `Wind: ${wind.speed ?? "N/A"} m/s`;
+  gust.textContent = `Gust: ${wind.gust ?? "N/A"} m/s`;
   icon.src = `${weatherIcon}`;
   icon.alt = weatherMain;
   mainWeather.textContent = `${weatherMain ?? "N/A"}`;

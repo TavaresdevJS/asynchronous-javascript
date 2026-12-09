@@ -91,16 +91,49 @@ body {
   min-height: 500px;
   border-radius: 24px;
   overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
 }
 
 .sidebar {
   background-color: #f7f7f7;
   flex: 1;
+  padding: 2rem;
 }
 
 .main {
   background-color: #fafafa;
   flex: 3;
+  padding: 2rem;
+  flex-direction: column;
+}
+
+#results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+#main-temperature {
+  font-size: 6rem;
+  color: #555;
+}
+
+#weather-main {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+#feels-like,
+#humidity,
+#wind,
+#wind-gust {
+  color: #a1a1a1;
+}
+
+#weather-icon {
+  width: 80px;
 }
 
 .hidden {
