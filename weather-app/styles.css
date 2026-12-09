@@ -78,6 +78,18 @@ h6 {
 /* My own CSS */
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap");
 
+:root {
+  --bg-page: #e9e9e9;
+  --bg-main: #fafafa;
+  --bg-sidebar: #f7f7f7;
+  --bg-card: #ffffff;
+  --border: #e5e5e5;
+  --text-strong: #000000;
+  --text: #333333;
+  --text-temp: #555555;
+  --text-muted: #a1a1a1;
+}
+
 body {
   background-color: #e9e9e9;
   min-height: 100vh;
