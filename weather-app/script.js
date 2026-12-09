@@ -1,6 +1,12 @@
 const cityDropdown = document.getElementById("location-selector");
 const showWeatherBtn = document.getElementById("get-weather-btn");
 const mainTemperature = document.getElementById("main-temperature");
+const feelsLike = document.getElementById("feels-like");
+const humidity = document.getElementById("humidity");
+const wind = document.getElementById("wind");
+const gust = document.getElementById("wind-gust");
+const weatherIcon = document.getElementById("weather-icon");
+const mainWeather = document.getElementById("weather-main");
 
 async function getWeather(city) {
   try {
@@ -38,4 +44,6 @@ const renderWeather = (data) => {
   const weatherIcon = weather[0].icon;
 
   mainTemperature.textContent = `${main.temp}`;
+  feelsLike.textContent = `${main.feels_like}`;
+  humidity.textContent = `${main.humidity}`;
 };
