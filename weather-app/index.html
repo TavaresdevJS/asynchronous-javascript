@@ -2,7 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
+    <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="app">
+      <main class="main">
+        <header class="header">
+          <h1>City</h1>
+          <h2>Date</h2>
+        </header>
+        <div id="results"></div>
+      </main>
+      <aside class="sidebar">
+        <h2>Good morning!</h2>
+        <h3>Time</h3>
+        <button id="get-weather-btn">Get Weather</button>
+      </aside>
+    </div>
+    <script src="./script.js" defer></script>
+  </body>
 </html>
