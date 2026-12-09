@@ -9,17 +9,25 @@
   <body>
     <div class="app">
       <main class="main">
-        <header class="header">
-          <h1>City</h1>
-          <h2>Date</h2>
+        <header class="header hidden">
+          <div id="location">New York</div>
+          <div id="date">date</div>
         </header>
-        <div id="results"></div>
+        <div id="results" class="results hidden">
+          <div id="main-temperature"></div>
+          <div id="feels-like"></div>
+          <div id="humidity"></div>
+          <div id="wind"></div>
+          <div id="wind-gust"></div>
+          <img id="weather-icon" alt="" />
+          <div id="weather-main"></div>
+        </div>
       </main>
       <aside class="sidebar">
         <h2>Good morning!</h2>
         <h3>Time</h3>
-        <label for="city-selector">Weather for:</label>
-        <select id="city-selector">
+        <label for="location-selector">Weather for:</label>
+        <select id="location-selector">
           <option value="">--Please choose an option--</option>
           <option value="new york">New York</option>
           <option value="los angeles">Los Angeles</option>
