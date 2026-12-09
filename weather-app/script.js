@@ -8,6 +8,8 @@ const gust = document.getElementById("wind-gust");
 const icon = document.getElementById("weather-icon");
 const mainWeather = document.getElementById("weather-main");
 const locationCity = document.getElementById("location");
+const results = document.getElementById("results");
+const header = document.querySelector(".header");
 
 async function getWeather(city) {
   try {
@@ -53,4 +55,6 @@ const renderWeather = (data) => {
   icon.src = `${weatherIcon}`;
   icon.alt = weatherMain;
   mainWeather.textContent = `${weatherMain ?? "N/A"}`;
+  header.classList.remove("hidden");
+  results.classList.remove("hidden");
 };
